@@ -5,7 +5,7 @@
 ===================================== */
 
 // Company email address
-const companyEmail = "jasimrpoman.7@gmail.com";
+const companyEmail = "jasimproman.7@gmail.com";
 
 // WhatsApp number: country code + number
 // Pakistan example format: 923155429918
